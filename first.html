@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Courses Taught</h1>
+  <ol type="a">
+    <li>Web Programming</li>
+    <li>Discrete Structures</li>
+    <li>Electronic Commerce</li>
+    <li>Database Systems</li>
+    <li>Introduction to Computing</li>
+  </ol>
+
+  <h2>Nested List Example</h2>
+  <ol type="I">
+     <li>
+      Web Programming
+      <ul>
+        <li>
+          Autumn
+          <ol type="I">
+            <li>September - January</li>
+            <li>February - June</li>
+          </ol>
+        </li>
+        <li>Spring</li>
+      </ul>
+    </li>
+    <li>
+      Discrete Structures
+      <ul>
+        <li>Summer</li>
+      </ul>
+    </li>
+    <li>Electronic Commerce</li>
+    <li>Database Systems</li>
+    <li>Introduction to Computing</li>
+  </ol>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expenses and Income Table</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+            font-family: serif;
+            font-size: 18px;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<table border="2">
+    <tr>
+        <th rowspan="2">Year</th>
+        <th rowspan="2">Quarter</th>
+        <th colspan="2">Expenses</th>
+        <th colspan="2">Income</th>
+    </tr>
+    <tr>
+        <th>Islamabad</th>
+        <th>Lahore</th>
+        <th>Islamabad</th>
+        <th>Lahore</th>
+    </tr>
+
+    <!-- 2019 -->
+    <tr>
+        <td rowspan="4">2019</td>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+
+    <!-- 2020 -->
+    <tr>
+        <td rowspan="4">2020</td>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>1886</td>
+        <td>7280</td>
+        <td>8850</td>
+        <td>6425</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
+
+<!-- Task 2 -->
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        table {
+            border: 2px solid #555;
+            border-collapse: collapse;
+            width: 600px;
+        }
+        td {
+            border: 1px solid #555;
+            padding: 8px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        select {
+            width: 95%;
+            padding: 5px;
+        }
+        .center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<form>
+    <table>
+        <tr>
+            <td>Name</td>
+            <td><input type="text" placeholder="Enter Name"></td>
+        </tr>
+
+        <tr>
+            <td>Email</td>
+            <td><input type="email" placeholder="Enter Email"></td>
+        </tr>
+
+        <tr>
+            <td>Mobile Number</td>
+            <td><input type="text" placeholder="Enter Mobile Number"></td>
+        </tr>
+
+        <tr>
+            <td>Arrival Date</td>
+            <td><input type="date"></td>
+        </tr>
+
+        <tr>
+            <td>Room Type</td>
+            <td>
+                <input type="radio" name="room"> Single
+                <input type="radio" name="room"> Double
+                <input type="radio" name="room"> Presidential Suite
+            </td>
+        </tr>
+
+        <tr>
+            <td>Preferences</td>
+            <td>
+                <input type="checkbox"> Non Smoking
+                <input type="checkbox"> Internet
+                <input type="checkbox"> Firm Mattress
+            </td>
+        </tr>
+
+        <tr>
+            <td>Mode of Payment</td>
+            <td>
+                <select>
+                    <option>Select</option>
+                    <option>Cash</option>
+                    <option>Credit Card</option>
+                    <option>Debit Card</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="center">
+                <input type="submit" value="Submit">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task #2 Layout</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Main wrapper */
+        .container {
+            width: 100%;
+        }
+
+        /* Header */
+        .header {
+            height: 150px;
+            background: #4db6ac;
+            color: white;
+            text-align: center;
+            padding-top: 40px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* Navigation bar */
+        .nav {
+            background: black;
+            padding: 10px;
+        }
+
+        .nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        /* Content area */
+        .content {
+            display: flex;
+        }
+
+        .side {
+            width: 10%;
+            background: red;
+            height: 400px;
+        }
+
+        .left {
+            width: 30%;
+            background: green;
+            height: 400px;
+            color: white;
+            padding: 10px;
+        }
+
+        .right {
+            width: 50%;
+            background: orange;
+            height: 400px;
+            color: white;
+            padding: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            background: blue;
+            color: white;
+            text-align: left;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        ONLINE SHOPPING
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Products</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <div class="side"></div>
+
+        <div class="left">
+            <h3>Left</h3>
+        </div>
+
+        <div class="right">
+            <h3>Right</h3>
+        </div>
+
+        <div class="side"></div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        Footer Section
+    </div>
+
+</div>
+
+</body>
+</html>
